@@ -1,0 +1,22 @@
+[project]
+name = "minirag"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "asyncpg>=0.31.0",
+    "httpx>=0.28.1",
+    "ollama>=0.6.2",
+    "pdfplumber>=0.11.9",
+    "pgvector>=0.4.2",
+    "psycopg2-binary>=2.9.12",
+    "python-dotenv>=1.2.2",
+    "sqlalchemy>=2.0.49",
+]
+
+[project.scripts]
+minirag = "main:main"
+
+[tool.setuptools]
+py-modules = ["main", "utils", "retriever", "prompt", "llm_response"]

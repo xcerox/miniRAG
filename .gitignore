@@ -1,0 +1,11 @@
+.venv/
+__pycache__/
+*.pyc
+.env
+
+# Claude
+.claude/
+memory/
+
+# Build artifacts
+*.egg-info/

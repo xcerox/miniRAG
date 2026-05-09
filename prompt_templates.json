@@ -1,0 +1,18 @@
+{
+  "en": {
+    "no_context": "You are a document assistant.\n\nQUESTION: {question}\n\nAnswer: I could not find information about that in the available documents.",
+    "fragment": "[Fragment {index} — Source: {source}, Relevance: {similarity:.2f}]\n{text}",
+    "prompt": "You are an assistant specialized in document queries. Your task is to answer using the provided fragments as context.\n\nINSTRUCTIONS:\n1. Use the fragments to build your answer, even if they don't contain the exact answer — infer and synthesize from them\n2. If fragments have partial information, use it to give the best possible answer\n3. Only say \"I could not find information about that in the documents.\" if the fragments are completely irrelevant\n4. Do not invent data not present in the fragments\n5. You may cite the source if useful\n\nFRAGMENTS:\n{context}\n\nQUESTION: {question}\n\nAnswer:",
+    "no_info_phrase": "I could not find information about that in the documents.",
+    "hyde_prompt": "Generate a paragraph that could appear in a document and directly answers this question. Write only the paragraph, no explanations.\n\nQUESTION: {question}\n\nHypothetical paragraph:",
+    "multi_prompt": "Generate {n} different ways to ask the following question, keeping the same meaning. Return only the questions, one per line, no numbering.\n\nORIGINAL QUESTION: {question}\n\nVariants:"
+  },
+  "es": {
+    "no_context": "Eres un asistente de consultas sobre documentos.\n\nPREGUNTA: {question}\n\nResponde: No encontré información sobre eso en los documentos disponibles.",
+    "fragment": "[Fragmento {index} — Fuente: {source}, Relevancia: {similarity:.2f}]\n{text}",
+    "prompt": "Eres un asistente especializado en consultas sobre documentos. Tu tarea es responder usando los fragmentos provistos como contexto.\n\nINSTRUCCIONES:\n1. Usa los fragmentos para construir tu respuesta, aunque no contengan la respuesta exacta — infiere y sintetiza a partir de ellos\n2. Si los fragmentos tienen información parcial, úsala para dar la mejor respuesta posible\n3. Solo di \"No encontré información sobre eso en los documentos.\" si los fragmentos son completamente irrelevantes a la pregunta\n4. No inventes datos que no estén en los fragmentos\n5. Puedes mencionar la fuente si es útil\n\nFRAGMENTOS:\n{context}\n\nPREGUNTA: {question}\n\nRespuesta:",
+    "no_info_phrase": "No encontré información sobre eso en los documentos.",
+    "hyde_prompt": "Genera un párrafo que podría aparecer en un documento y que responda directamente a esta pregunta. Escribe solo el párrafo, sin explicaciones.\n\nPREGUNTA: {question}\n\nPárrafo hipotético:",
+    "multi_prompt": "Genera {n} formas diferentes de hacer la siguiente pregunta, manteniendo el mismo significado. Devuelve solo las preguntas, una por línea, sin numeración.\n\nPREGUNTA ORIGINAL: {question}\n\nVariantes:"
+  }
+}
