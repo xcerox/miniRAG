@@ -5,6 +5,21 @@ Minimal RAG (Retrieval-Augmented Generation) for the console. Uses Ollama for lo
 > Licensed under [GNU GPL v3](LICENSE) — free for learning and open source projects.
 > Commercial use requires the derivative work to also be open source.
 
+## What problems does this solve?
+
+Most organizations have knowledge trapped in documents — manuals, contracts, reports, policies — that nobody reads because finding the right answer takes too long. miniRAG lets you talk to those documents in plain language and get direct answers, without sending your data to any external service.
+
+**Concrete use cases:**
+
+- **HR & internal policies** — "How many vacation days do I get after my first year?" instead of scrolling through a 40-page handbook
+- **Legal & contracts** — "What are the termination clauses in this agreement?" without reading the full document
+- **Technical manuals** — "What does error code E-401 mean and how do I fix it?" across hundreds of pages of documentation
+- **Financial reports** — "What was the operating margin in Q3 and what explains the variance?" from dense PDF reports
+- **Customer support** — Answer repetitive questions automatically from your own product documentation
+- **Compliance & audits** — "Does our policy cover this scenario?" with traceable answers pointing to the source fragment
+
+**Why local?** Everything runs on your own machine. Documents never leave your infrastructure — no OpenAI, no cloud APIs, no data exposure.
+
 ## Stack
 
 - **LLM & Embeddings** — Ollama (local)
