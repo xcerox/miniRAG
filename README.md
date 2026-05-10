@@ -89,11 +89,15 @@ All settings are controlled via `.env`:
 ```
 miniRAG/
 ├── main.py               # CLI entry point
-├── utils.py              # All core logic (DB, embeddings, RAG pipeline)
+├── utils.py              # All core logic
+│   ├── Config            # Env vars and constants
+│   ├── ORM               # SQLAlchemy Doc model + pgvector schema
+│   ├── Database          # index(), _query_vector(), get_collection()
+│   ├── Ollama            # embedded(), call_llm(), rerank()
+│   ├── Prompt            # build_prompt(), _load_templates()
+│   ├── RAG pipeline      # rag(), retrieve(), diagnose_rag()
+│   └── File ingestion    # load_file(), _chunk_text()
 ├── prompt_templates.json # Prompt templates (en/es)
-├── retriever.py          # Reserved for custom retrieval logic
-├── llm_response.py       # Reserved for custom LLM logic
-├── prompt.py             # Reserved for custom prompt logic
 ├── docker-compose.yml
 ├── pyproject.toml
 └── .env
